@@ -2,7 +2,8 @@
 
 ## Commits and releases
 - No AI or tool attribution anywhere: no "Generated with" lines, no `Co-Authored-By` bot trailers, in commits, tags, PRs, or files.
-- Do not commit, tag, or push without being asked.
+- Commit completed work without asking, split by concern (one logical change per commit); never tag or push without being asked.
+- Commit messages: Conventional Commits (`<type>: imperative subject`, lowercase after the colon, ~72 chars; types feat/fix/refactor/docs/test/chore/ci/perf, no scope, body only for the why). No trailers, no boilerplate.
 - Version is single-sourced from `pyproject.toml`; bump with `python3 scripts/bump_version.py X.Y.Z`.
 - Runtime dependencies are single-sourced from `requirements.txt`; `pyproject.toml` reads them via setuptools dynamic metadata.
 - `CHANGELOG.md` leads with the current work: one top section, replaced each release. Past release sections stay collapsed in a `<details>` block at the bottom (`### [x.y.z]` headings). Release notes on GitHub are generated from the top section by `.github/workflows/release.yml` on a `v*` tag push.
